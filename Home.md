@@ -1,2 +1,7 @@
-Welcome to the PCHost wiki!
-[[https://github.com/heksan/PCHost/tree/master/ComputerHost/zMics/cap1.PNG|alt=screen]]
+Few screenshots:
+
+[[https://github.com/heksan/PCHost/blob/master/ComputerHost/zMics/cap4.PNG|alt=screen]]
+[[https://github.com/heksan/PCHost/blob/master/ComputerHost/zMics/cap5.PNG|alt=screen]][[https://github.com/heksan/PCHost/blob/master/ComputerHost/zMics/cap3.PNG|alt=screen]]
+
+
+
